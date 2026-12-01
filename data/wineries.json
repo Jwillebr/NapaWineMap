@@ -1,7 +1,7 @@
 {
   "source": "https://www.napawineproject.com/reviews/",
-  "scrapedAt": "2026-11-24T01:44:57.121Z",
-  "geocodedAt": "2026-11-24T01:50:52.549Z",
+  "scrapedAt": "2026-12-01T04:46:57.766Z",
+  "geocodedAt": "2026-12-01T04:52:17.657Z",
   "count": 855,
   "mapped": 827,
   "wineries": [
@@ -1816,8 +1816,8 @@
       "cave": true,
       "archived": false,
       "aka": null,
-      "lat": 38.3979656,
-      "lng": -122.3584318,
+      "lat": 38.3975199,
+      "lng": -122.359234,
       "precision": "street"
     },
     {
@@ -2270,8 +2270,8 @@
       "cave": true,
       "archived": false,
       "aka": "Owned by Plumpjack",
-      "lat": 38.5835107,
-      "lng": -122.4409128,
+      "lat": 38.5569078,
+      "lng": -122.45321,
       "precision": "street"
     },
     {
@@ -2531,8 +2531,8 @@
       "cave": false,
       "archived": false,
       "aka": "About 50/50 Napa & Sonoma wines",
-      "lat": 38.226844,
-      "lng": -122.353264,
+      "lat": 38.250153,
+      "lng": -122.356683,
       "precision": "street",
       "offset": true
     },
@@ -3431,8 +3431,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.226844,
-      "lng": -122.353899,
+      "lat": 38.250153,
+      "lng": -122.357318,
       "precision": "street",
       "offset": true
     },
@@ -4119,8 +4119,8 @@
       "cave": true,
       "archived": false,
       "aka": null,
-      "lat": 38.512066,
-      "lng": -122.455988,
+      "lat": 38.511903,
+      "lng": -122.455699,
       "precision": "street",
       "offset": true
     },
@@ -4172,8 +4172,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.4600081,
-      "lng": -122.4204341,
+      "lat": 38.459174,
+      "lng": -122.42184,
       "precision": "street"
     },
     {
@@ -4434,8 +4434,8 @@
       "cave": false,
       "archived": false,
       "aka": "Debauchee",
-      "lat": 38.5097002,
-      "lng": -122.4780423,
+      "lat": 38.5059844,
+      "lng": -122.4714971,
       "precision": "street"
     },
     {
@@ -6112,10 +6112,9 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.464194,
-      "lng": -122.413045,
-      "precision": "street",
-      "offset": true
+      "lat": 38.4641943,
+      "lng": -122.4133628,
+      "precision": "street"
     },
     {
       "slug": "honrama-cellars",
@@ -6271,8 +6270,8 @@
       "cave": true,
       "archived": false,
       "aka": null,
-      "lat": 38.2551209,
-      "lng": -122.3411277,
+      "lat": 38.2548966,
+      "lng": -122.3699855,
       "precision": "street"
     },
     {
@@ -6592,9 +6591,9 @@
       "precision": "rooftop"
     },
     {
-      "slug": "jarvis-estate-winery",
+      "slug": "jarvis-winery",
       "name": "Jarvis Estate Winery",
-      "url": "https://www.napawineproject.com/jarvis-estate-winery/",
+      "url": "https://www.napawineproject.com/jarvis-winery/",
       "address": "2970 Monticello Rd, Napa, CA",
       "city": "Napa",
       "appellation": "Yountville",
@@ -6610,9 +6609,9 @@
       "offset": true
     },
     {
-      "slug": "jarvis-winery",
+      "slug": "jarvis-estate-winery",
       "name": "Jarvis Estate Winery",
-      "url": "https://www.napawineproject.com/jarvis-winery/",
+      "url": "https://www.napawineproject.com/jarvis-estate-winery/",
       "address": "2970 Monticello Rd, Napa, CA",
       "city": "Napa",
       "appellation": "Yountville",
@@ -6840,9 +6839,9 @@
       "offset": true
     },
     {
-      "slug": "joseph-phelps-winery",
+      "slug": "joseph-phelps-vineyards",
       "name": "Joseph Phelps Vineyards",
-      "url": "https://www.napawineproject.com/joseph-phelps-winery/",
+      "url": "https://www.napawineproject.com/joseph-phelps-vineyards/",
       "address": "200 Taplin Road, St. Helena, CA",
       "city": "St. Helena",
       "appellation": "St. Helena",
@@ -6858,9 +6857,9 @@
       "offset": true
     },
     {
-      "slug": "joseph-phelps-vineyards",
+      "slug": "joseph-phelps-winery",
       "name": "Joseph Phelps Vineyards",
-      "url": "https://www.napawineproject.com/joseph-phelps-vineyards/",
+      "url": "https://www.napawineproject.com/joseph-phelps-winery/",
       "address": "200 Taplin Road, St. Helena, CA",
       "city": "St. Helena",
       "appellation": "St. Helena",
@@ -8577,8 +8576,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.512316,
-      "lng": -122.456306,
+      "lat": 38.512066,
+      "lng": -122.455988,
       "precision": "street",
       "offset": true
     },
@@ -8951,8 +8950,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.4061597,
-      "lng": -122.441052,
+      "lat": 38.3720977,
+      "lng": -122.4158076,
       "precision": "street"
     },
     {
@@ -9392,8 +9391,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.4434798,
-      "lng": -122.4087703,
+      "lat": 38.436616,
+      "lng": -122.4026123,
       "precision": "street"
     },
     {
@@ -11391,8 +11390,8 @@
       "cave": true,
       "archived": false,
       "aka": "Several wineries in Napa & Sierra foothills",
-      "lat": 38.511816,
-      "lng": -122.456306,
+      "lat": 38.511903,
+      "lng": -122.456334,
       "precision": "street",
       "offset": true
     },
@@ -11443,10 +11442,9 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.464194,
-      "lng": -122.41368,
-      "precision": "street",
-      "offset": true
+      "lat": 38.4612059,
+      "lng": -122.4186102,
+      "precision": "street"
     },
     {
       "slug": "roy-estate",
@@ -13516,9 +13514,9 @@
       "precision": "rooftop"
     },
     {
-      "slug": "the-terraces",
+      "slug": "the-terraces-wine",
       "name": "The Terraces Wine",
-      "url": "https://www.napawineproject.com/the-terraces/",
+      "url": "https://www.napawineproject.com/the-terraces-wine/",
       "address": "1450 Silverado Trail, Rutherford, CA",
       "city": "Rutherford",
       "appellation": "Rutherford",
@@ -13535,9 +13533,9 @@
       "offset": true
     },
     {
-      "slug": "the-terraces-wine",
+      "slug": "the-terraces",
       "name": "The Terraces Wine",
-      "url": "https://www.napawineproject.com/the-terraces-wine/",
+      "url": "https://www.napawineproject.com/the-terraces/",
       "address": "1450 Silverado Trail, Rutherford, CA",
       "city": "Rutherford",
       "appellation": "Rutherford",
@@ -14424,8 +14422,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.4238423,
-      "lng": -122.3914693,
+      "lat": 38.4288317,
+      "lng": -122.3955332,
       "precision": "street"
     },
     {
