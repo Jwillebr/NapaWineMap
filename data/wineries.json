@@ -1,7 +1,7 @@
 {
   "source": "https://www.napawineproject.com/reviews/",
-  "scrapedAt": "2026-12-01T04:46:57.766Z",
-  "geocodedAt": "2026-12-01T04:52:17.657Z",
+  "scrapedAt": "2026-12-08T03:35:52.478Z",
+  "geocodedAt": "2026-12-08T03:35:56.044Z",
   "count": 855,
   "mapped": 827,
   "wineries": [
@@ -2885,8 +2885,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.585228,
-      "lng": -122.569971,
+      "lat": 38.584678,
+      "lng": -122.569425,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -3201,8 +3201,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.588648,
-      "lng": -122.577495,
+      "lat": 38.588311,
+      "lng": -122.575775,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -4241,8 +4241,8 @@
       "cave": false,
       "archived": false,
       "aka": "At the Four Seasons in Calistoga",
-      "lat": 38.58746,
-      "lng": -122.58605,
+      "lat": 38.588311,
+      "lng": -122.583625,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -6591,9 +6591,9 @@
       "precision": "rooftop"
     },
     {
-      "slug": "jarvis-winery",
+      "slug": "jarvis-estate-winery",
       "name": "Jarvis Estate Winery",
-      "url": "https://www.napawineproject.com/jarvis-winery/",
+      "url": "https://www.napawineproject.com/jarvis-estate-winery/",
       "address": "2970 Monticello Rd, Napa, CA",
       "city": "Napa",
       "appellation": "Yountville",
@@ -6609,9 +6609,9 @@
       "offset": true
     },
     {
-      "slug": "jarvis-estate-winery",
+      "slug": "jarvis-winery",
       "name": "Jarvis Estate Winery",
-      "url": "https://www.napawineproject.com/jarvis-estate-winery/",
+      "url": "https://www.napawineproject.com/jarvis-winery/",
       "address": "2970 Monticello Rd, Napa, CA",
       "city": "Napa",
       "appellation": "Yountville",
@@ -7104,6 +7104,25 @@
       "lng": -122.326075,
       "precision": "town",
       "via": "centroid:oak knoll",
+      "offset": true
+    },
+    {
+      "slug": "kelly-fleming-release-party",
+      "name": "Kelly Fleming Release Party",
+      "url": "https://www.napawineproject.com/kelly-fleming-release-party/",
+      "address": null,
+      "city": null,
+      "appellation": "Calistoga",
+      "phone": null,
+      "website": "http://www.kellyflemingwines.com",
+      "visiting": null,
+      "cave": false,
+      "archived": false,
+      "aka": null,
+      "lat": 38.584678,
+      "lng": -122.589975,
+      "precision": "town",
+      "via": "centroid:calistoga",
       "offset": true
     },
     {
@@ -8363,8 +8382,8 @@
       "cave": false,
       "archived": false,
       "aka": "Charbono",
-      "lat": 38.58222,
-      "lng": -122.591634,
+      "lat": 38.5788,
+      "lng": -122.5924,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -9408,8 +9427,8 @@
       "cave": false,
       "archived": false,
       "aka": "Napa + Sonoma Chardonnay",
-      "lat": 38.30616,
-      "lng": -122.29325,
+      "lat": 38.2975,
+      "lng": -122.2996,
       "precision": "town",
       "via": "centroid:napa",
       "offset": true
@@ -10203,25 +10222,6 @@
       "lat": 38.50721891577,
       "lng": -122.473667279799,
       "precision": "rooftop"
-    },
-    {
-      "slug": "peter-franus",
-      "name": "Peter Franus Wines",
-      "url": "https://www.napawineproject.com/peter-franus/",
-      "address": "P.O. Box 10575, Napa, CA",
-      "city": "Napa",
-      "appellation": null,
-      "phone": "(707) 945-0542",
-      "website": "https://www.peterfranus.com",
-      "visiting": "By appointment",
-      "cave": false,
-      "archived": false,
-      "aka": null,
-      "lat": 38.28884,
-      "lng": -122.29325,
-      "precision": "town",
-      "via": "centroid:napa",
-      "offset": true
     },
     {
       "slug": "phifer-pavitt-winery",
@@ -12975,8 +12975,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.57538,
-      "lng": -122.591634,
+      "lat": 38.572922,
+      "lng": -122.589975,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -14108,8 +14108,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.57014,
-      "lng": -122.58605,
+      "lat": 38.569289,
+      "lng": -122.583625,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -14806,8 +14806,8 @@
       "cave": false,
       "archived": false,
       "aka": null,
-      "lat": 38.568952,
-      "lng": -122.577495,
+      "lat": 38.569289,
+      "lng": -122.575775,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
@@ -14825,8 +14825,8 @@
       "cave": false,
       "archived": false,
       "aka": "1000th visit & tasting",
-      "lat": 38.572372,
-      "lng": -122.569971,
+      "lat": 38.572922,
+      "lng": -122.569425,
       "precision": "town",
       "via": "centroid:calistoga",
       "offset": true
