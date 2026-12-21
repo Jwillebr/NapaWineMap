@@ -1,7 +1,7 @@
 {
   "source": "https://www.napawineproject.com/reviews/",
-  "scrapedAt": "2026-12-15T11:30:33.343Z",
-  "geocodedAt": "2026-12-15T11:30:35.912Z",
+  "scrapedAt": "2026-12-21T22:07:32.197Z",
+  "geocodedAt": "2026-12-21T22:07:34.920Z",
   "count": 855,
   "mapped": 827,
   "wineries": [
@@ -5942,9 +5942,9 @@
       "precision": "rooftop"
     },
     {
-      "slug": "hess-persson-estates",
+      "slug": "hess-collection",
       "name": "Hess Persson Estates",
-      "url": "https://www.napawineproject.com/hess-persson-estates/",
+      "url": "https://www.napawineproject.com/hess-collection/",
       "address": "4411 Redwood Road, Napa, CA",
       "city": "Napa",
       "appellation": "Howell Mountain",
@@ -5960,9 +5960,9 @@
       "offset": true
     },
     {
-      "slug": "hess-collection",
+      "slug": "hess-persson-estates",
       "name": "Hess Persson Estates",
-      "url": "https://www.napawineproject.com/hess-collection/",
+      "url": "https://www.napawineproject.com/hess-persson-estates/",
       "address": "4411 Redwood Road, Napa, CA",
       "city": "Napa",
       "appellation": "Howell Mountain",
@@ -11298,7 +11298,7 @@
       "url": "https://www.napawineproject.com/robert-mondavi-winery/",
       "address": "7801 St. Helena Highway, Oakville, CA",
       "city": "Oakville",
-      "appellation": "Oakville",
+      "appellation": "St. Helena",
       "phone": "(888) 766-6328",
       "website": "https://www.robertmondavi.com",
       "visiting": "Walk-ins welcome",
